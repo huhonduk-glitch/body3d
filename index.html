@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39; &#39;wasm-unsafe-eval&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data: blob:; connect-src &#39;self&#39; data: blob:; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#b9d6cb">
+  <title>3D 몸 보기</title>
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-DEF__cme.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CdSsrzUY.js">
+  <link rel="stylesheet" crossorigin href="./assets/preload-helper-oBXhBkRE.css">
+</head>
+<body>
+  <header>
+    <h1>3D 몸 보기</h1>
+    <button type="button" id="quiz" aria-pressed="false">이름 숨기기</button>
+    <button type="button" id="open-credits">출처</button>
+  </header>
+
+  <main id="stage">
+    <canvas id="view" aria-label="3D 몸 모형. 끌어서 돌리고, 두 손가락으로 확대합니다. 부위 이름은 부위 찾기 목록에서도 고를 수 있습니다."></canvas>
+
+    <select id="find" aria-label="부위 찾기"><option value="">부위 찾기</option></select>
+    <div id="tools">
+      <button type="button" id="inside" aria-pressed="false" hidden>속 보기</button>
+      <button type="button" id="sternum" aria-pressed="false" hidden>가슴뼈 함께</button>
+      <button type="button" id="whole" hidden>온몸으로</button>
+      <a class="button" id="to-move" href="move.html">움직이는 다리</a>
+    </div>
+
+    <div id="layers">
+      <input type="range" id="layer" min="0" max="4" step="1" value="0" aria-label="보이는 층">
+      <ol aria-hidden="true"><li>뼈</li><li>깊은<br>근육</li><li>중간<br>근육</li><li>겉<br>근육</li><li>장기<br>혈관</li></ol>
+    </div>
+
+    <p id="status" role="status"></p>
+  </main>
+
+  <footer>
+    <section id="card" aria-live="polite">
+      <div id="name"><h2></h2><p></p></div>
+      <button type="button" id="reveal" hidden>이름 확인</button>
+      <button type="button" id="heart" hidden>심장만 보기</button>
+      <button type="button" id="solo" hidden>이것만 보기</button>
+    </section>
+    <div id="views" role="group" aria-label="보는 방향">
+      <button type="button" data-view="front">앞</button>
+      <button type="button" data-view="back">뒤</button>
+      <button type="button" data-view="side">옆</button>
+      <button type="button" data-view="angle">비스듬히</button>
+    </div>
+    <div id="spread">
+      <label for="explode">벌리기</label>
+      <input type="range" id="explode" min="0" max="100" value="0">
+      <button type="button" id="assemble" disabled>다시 조립</button>
+    </div>
+    <p id="notice">시험판 · 학습용 모형입니다. 진단이나 치료 안내가 아닙니다.</p>
+  </footer>
+
+  <dialog id="credits" aria-labelledby="credits-title">
+    <h2 id="credits-title">출처와 안내</h2>
+    <p>3D 모형: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html" target="_blank" rel="noopener noreferrer">BodyParts3D</a>, © The Database Center for Life Science licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC Attribution 4.0 International</a></p>
+    <p>고친 점: 필요한 부위만 골라 면 수를 줄이고, 색과 우리말 이름을 붙였습니다. 심장 조각은 다른 판(4.0)에서 가져와 높이를 맞췄습니다.</p>
+    <p>성인 남성 한 사람을 본뜬 모형이라 실제 몸은 사람마다 다릅니다. 근육을 깊은·중간·겉으로 나눈 것은 보기 편하게 하려는 구분입니다.</p>
+    <p>혈관과 심장의 색은 피 속 산소가 많으면 빨강, 적으면 파랑입니다.</p>
+    <p>쓴 프로그램: three.js, meshoptimizer, MediaPipe. <a href="licenses/licenses.txt" target="_blank">라이선스 전문</a>, <a href="licenses/mediapipe-notice.txt" target="_blank">MediaPipe 고지</a></p>
+    <p>이 화면은 이름이나 점수를 묻지 않고, 저장하거나 보내지도 않습니다.</p>
+    <form method="dialog"><button>닫기</button></form>
+  </dialog>
+</body>
+</html>

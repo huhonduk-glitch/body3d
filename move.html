@@ -9,15 +9,16 @@
   <meta name="theme-color" content="#b9d6cb">
   <title>움직이는 다리 - 3D 몸 보기</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/move-B-5CXx0H.js"></script>
+  <script type="module" crossorigin src="./assets/move-CUlfw0qG.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/preload-helper-CdSsrzUY.js">
-  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-BPniH8p8.js">
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-C7FmwGlK.js">
   <link rel="stylesheet" crossorigin href="./assets/preload-helper-oBXhBkRE.css">
-  <link rel="stylesheet" crossorigin href="./assets/move-dw4X0FCc.css">
+  <link rel="stylesheet" crossorigin href="./assets/move-BGe9iXGb.css">
 </head>
 <body>
   <header>
     <h1 id="title">움직이는 다리</h1>
+    <a class="button" id="to-kick" href="move.html?move=kick">무릎 펴기</a>
     <a class="button" href="index.html">온몸 보기</a>
   </header>
 
@@ -35,7 +36,13 @@
 
   <footer>
     <p id="say" aria-live="polite"></p>
-    <div class="two" role="group" aria-label="움직이지 않는 곳">
+    <div class="steps" role="group" aria-label="단계">
+      <button type="button" data-step="1">1 붙는 곳</button>
+      <button type="button" data-step="2">2 당기기</button>
+      <button type="button" data-step="3">3 펴기</button>
+      <button type="button" data-step="4">4 내리기</button>
+    </div>
+    <div class="two" id="fix" role="group" aria-label="움직이지 않는 곳">
       <button type="button" data-fixed="pelvis">골반 고정</button>
       <button type="button" data-fixed="foot">발 고정</button>
     </div>
@@ -48,6 +55,7 @@
       <button type="button" id="play">움직여 보기</button>
       <button type="button" id="lever" aria-pressed="false">지레로 보기</button>
       <button type="button" id="camera" aria-pressed="false">카메라 켜기</button>
+      <button type="button" id="save">그림 저장</button>
     </div>
     <p id="notice">시험판 · 이해를 돕는 단순 모형입니다. 내 근육을 재는 것이 아니며, 진단이나 치료 안내가 아닙니다. 모형: BodyParts3D, © DBCLS, CC BY 4.0</p>
   </footer>
@@ -56,7 +64,7 @@
     <h2 id="consent-title">카메라로 움직이기</h2>
     <p>카메라 영상에서 엉덩이, 무릎, 발목의 위치를 찾아 모형을 움직입니다.</p>
     <p><b>영상은 이 기기 안에서만 쓰고, 저장하거나 보내지 않습니다.</b> 카메라는 끄기를 누르거나 화면을 나가면 꺼집니다.</p>
-    <p>머리부터 발끝까지 보이게 두세 걸음 떨어져 <b>옆으로</b> 서세요. 한 사람만 보이게 하고, 카메라에 가까운 쪽 다리를 움직이세요. 둘레에 부딪힐 것이 없는지 보고 천천히 움직이세요.</p>
+    <p id="stand">머리부터 발끝까지 보이게 두세 걸음 떨어져 <b>옆으로</b> 서세요. 한 사람만 보이게 하고, 카메라에 가까운 쪽 다리를 움직이세요. 둘레에 부딪힐 것이 없는지 보고 천천히 움직이세요.</p>
     <p>학생이나 다른 사람을 비출 때는 먼저 동의를 받아 주세요. 실제 사람으로 정확도를 확인하기 전인 시험판입니다.</p>
     <p>처음 켤 때 약 13MB를 받습니다.</p>
     <form method="dialog" class="two"><button value="">그만두기</button><button value="ok" id="agree">카메라 켜기</button></form>

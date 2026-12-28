@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-Cp5-guOz.js","./meshopt_decoder.module-BPniH8p8.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper-CdSsrzUY.js";new URLSearchParams(location.search).has(`move`)?location.replace(`move.html${location.search}`):e(()=>import(`./main-Cp5-guOz.js`),__vite__mapDeps([0,1]),import.meta.url);

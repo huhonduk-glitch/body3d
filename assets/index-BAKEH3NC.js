@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-peWBgEFz.js","./meshopt_decoder.module-Bx3vlhQv.js"])))=>i.map(i=>d[i]);
-import{t as e}from"./preload-helper-Dh21QVXT.js";new URLSearchParams(location.search).has(`move`)?location.replace(`move.html${location.search}`):e(()=>import(`./main-peWBgEFz.js`),__vite__mapDeps([0,1]),import.meta.url);

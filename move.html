@@ -9,11 +9,11 @@
   <meta name="theme-color" content="#b9d6cb">
   <title>움직이는 다리 - 3D 몸 보기</title>
   <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/move-Yeahz8UY.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-CdSsrzUY.js">
-  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-C7FmwGlK.js">
-  <link rel="stylesheet" crossorigin href="./assets/preload-helper-oBXhBkRE.css">
-  <link rel="stylesheet" crossorigin href="./assets/move-BGe9iXGb.css">
+  <script type="module" crossorigin src="./assets/move-DOBeRUDG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-Dh21QVXT.js">
+  <link rel="modulepreload" crossorigin href="./assets/meshopt_decoder.module-Bx3vlhQv.js">
+  <link rel="stylesheet" crossorigin href="./assets/preload-helper-Bdp2RBcI.css">
+  <link rel="stylesheet" crossorigin href="./assets/move-5aJmIzmR.css">
 </head>
 <body>
   <header>
@@ -50,6 +50,7 @@
       <label for="hip">엉덩이</label><input type="range" id="hip" min="-15" max="120"><output for="hip"></output>
       <label for="knee">무릎</label><input type="range" id="knee" min="0" max="140"><output for="knee"></output>
       <label for="ankle">발목</label><input type="range" id="ankle" min="-40" max="35"><output for="ankle"></output>
+      <label for="elbow">팔꿈치</label><input type="range" id="elbow" min="0" max="140"><output for="elbow"></output>
     </div>
     <div class="three">
       <button type="button" id="play">움직여 보기</button>
@@ -62,7 +63,7 @@
 
   <dialog id="consent" aria-labelledby="consent-title">
     <h2 id="consent-title">카메라로 움직이기</h2>
-    <p>카메라 영상에서 엉덩이, 무릎, 발목의 위치를 찾아 모형을 움직입니다.</p>
+    <p>카메라 영상에서 <span id="points">엉덩이, 무릎, 발목</span>의 위치를 찾아 모형을 움직입니다.</p>
     <p><b>영상은 이 기기 안에서만 쓰고, 저장하거나 보내지 않습니다.</b> 카메라는 끄기를 누르거나 화면을 나가면 꺼집니다.</p>
     <p id="stand">머리부터 발끝까지 보이게 두세 걸음 떨어져 <b>옆으로</b> 서세요. 한 사람만 보이게 하고, 카메라에 가까운 쪽 다리를 움직이세요. 둘레에 부딪힐 것이 없는지 보고 천천히 움직이세요.</p>
     <p>학생이나 다른 사람을 비출 때는 먼저 동의를 받아 주세요. 실제 사람으로 정확도를 확인하기 전인 시험판입니다.</p>

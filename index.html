@@ -8,10 +8,11 @@
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#b9d6cb">
   <title>3D 몸 보기</title>
-  <link rel="icon" href="data:,">
-  <script type="module" crossorigin src="./assets/index-BtAai8zx.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-D7pgvKI9.js">
-  <link rel="stylesheet" crossorigin href="./assets/preload-helper-vi9VYimk.css">
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-CgqpXFh9.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/style-Y41vOlZL.js">
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DVGy2Y_0.js">
+  <link rel="stylesheet" crossorigin href="./assets/style-vi9VYimk.css">
 </head>
 <body>
   <header>
@@ -29,7 +30,7 @@
       <button type="button" id="sternum" aria-pressed="false" hidden>가슴뼈 함께</button>
       <button type="button" id="whole" hidden>온몸으로</button>
       <a class="button" id="to-move" href="move.html">움직이는 다리</a>
-      <select id="to-show" aria-label="동작 보기"><option value="">동작 보기</option><option value="kick">무릎 신전</option><option value="curl">팔꿈치 굴곡</option><option value="rise">발목 저측굴곡</option><option value="squat">스쿼트</option></select>
+      <select id="to-show" aria-label="동작 보기"><option value="">동작 보기</option><optgroup label="온몸 동작"><option value="longjump">제자리멀리뛰기</option><option value="shuttle">10m 왕복달리기</option><option value="medball">메디신볼 던지기</option></optgroup><optgroup label="한 관절씩"><option value="kick">무릎 신전</option><option value="curl">팔꿈치 굴곡</option><option value="rise">발목 저측굴곡</option><option value="squat">스쿼트</option></optgroup></select>
     </div>
 
     <div id="layers">
@@ -70,6 +71,6 @@
     <p>쓴 프로그램: three.js, meshoptimizer, MediaPipe. <a href="licenses/licenses.txt" target="_blank">라이선스 전문</a>, <a href="licenses/mediapipe-notice.txt" target="_blank">MediaPipe 고지</a></p>
     <p>이 화면은 이름이나 점수를 묻지 않고, 저장하거나 보내지도 않습니다.</p>
     <form method="dialog"><button>닫기</button></form>
-  </dialog>
+  </dialog>
 </body>
 </html>

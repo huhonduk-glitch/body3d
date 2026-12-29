@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./main-CE3HMD3y.js","./meshopt_decoder.module-icswj948.js","./parts-BE98GwHF.js"])))=>i.map(i=>d[i]);
+import"./style-Y41vOlZL.js";import{t}from"./preload-helper-DVGy2Y_0.js";var e=new URLSearchParams(location.search);e.has(`move`)?location.replace(`${[`longjump`,`shuttle`,`medball`].includes(e.get(`move`))||e.get(`body`)===`1`?`action`:`move`}.html${location.search}`):t(()=>import(`./main-CE3HMD3y.js`),__vite__mapDeps([0,1,2]),import.meta.url);
